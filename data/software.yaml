@@ -1,0 +1,3 @@
+- name: "xgmetrics"
+  description: "An R package for estimating expected-goals-style performance metrics in labor settings."
+  link: ""

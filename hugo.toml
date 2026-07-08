@@ -1,0 +1,26 @@
+baseURL = "https://efeda09.github.io/demo-site/"
+locale = "en-us"
+title = "Erik Haugland"
+
+enableRobotsTXT = true
+
+[params]
+  name = "Erik Haugland"
+  role = "Department of Economics, Harvard University"
+  year = "Fourth-year PhD candidate"
+  tagline = "I study labor markets the way I study a back four — looking for the gap before it opens."
+  email = "erik.haugland@fas.harvard.edu"
+  advisor = "Prof. Marta Reinholt"
+  committee = "Prof. Marta Reinholt, Prof. David Okonkwo, Prof. Lena Vik"
+  affiliations = "Harvard Center for Labor Economics; Sports Analytics Lab (affiliate)"
+  photo = "images/headshot.jpeg"
+  cv = "files/erik-haugland-cv.pdf"
+
+  [params.mysite]
+    credit = true
+    discovery = true
+
+  [params.social]
+    github = ""
+    scholar = ""
+    linkedin = ""

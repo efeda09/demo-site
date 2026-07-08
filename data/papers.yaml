@@ -1,0 +1,19 @@
+job_market_paper:
+  title: "Scoring Under Pressure: Incentive Contracts and Performance Variance in Professional Sports"
+  abstract: >
+    This paper uses play-by-play data from professional football leagues to estimate how contract
+    incentive structures affect performance consistency versus peak output, with implications for
+    personnel economics beyond sports.
+  status: "Under review, Journal of Labor Economics"
+
+working_papers:
+  - title: "Home Advantage as a Labor Market Signal"
+    coauthors: "with L. Vik"
+    description: "Sole-authored sections examine referee bias as a measurement-error problem."
+    status: "Under review"
+  - title: "Penalty Kicks and the Economics of Overconfidence"
+    coauthors: ""
+    description: "Solo project on decision-making under sequential high-stakes pressure."
+    status: "Draft complete, circulating for comments"
+
+published_papers: []
